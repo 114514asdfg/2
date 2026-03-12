@@ -1,0 +1,210 @@
+services:services
+  windows:services
+  windows
+    imagedockurr/windows
+    container_namewindows
+services
+  windows
+    imagedockurr/windows
+    container_namewindows
+services
+  windows
+    imagedockurr/windows
+    container_namewindows
+    environment
+services
+  windows
+    imagedockurr/windows
+    container_namewindows
+    environment
+services
+  windows
+    imagedockurr/windows
+    container_namewindows
+    environment
+services
+  windows
+    imagedockurr/windows
+    container_namewindows
+    environment:
+services:
+  windows:
+    image: dockurr/windows
+    container_name: windows
+    environment:
+services:
+  windows:
+    image: dockurr/windows
+    container_name: windows
+    environment:
+services:
+  windows:
+    image: dockurr/windows
+    container_name: windows
+    environment:
+      VERSION: "10l"
+services:
+  windows:
+    image: dockurr/windows
+    container_name: windows
+    environment:
+      VERSION: "10l"
+services:
+  windows:
+    image: dockurr/windows
+    container_name: windows
+    environment:
+      VERSION: "10l"
+services:
+  windows:
+    image: dockurr/windows
+    container_name: windows
+    environment:
+      VERSION: "10l"
+services:
+  windows:
+    image: dockurr/windows
+    container_name: windows
+    environment:
+      VERSION: "10l"
+services:
+  windows:
+    image: dockurr/windows
+    container_name: windows
+    environment:
+      VERSION: "10l"
+      USERNAME: "apepine"
+services:
+  windows:
+    image: dockurr/windows
+    container_name: windows
+    environment:
+      VERSION: "10l"
+      USERNAME: "apepine"
+services:
+  windows:
+    image: dockurr/windows
+    container_name: windows
+    environment:
+      VERSION: "10l"
+      USERNAME: "apepine"
+services:
+  windows:
+    image: dockurr/windows
+    container_name: windows
+    environment:
+      VERSION: "10l"
+      USERNAME: "apepine"
+services:
+  windows:
+    image: dockurr/windows
+    container_name: windows
+    environment:
+      VERSION: "10l"
+      USERNAME: "apepine"
+services:
+  windows:
+    image: dockurr/windows
+    container_name: windows
+    environment:
+      VERSION: "10l"
+      USERNAME: "apepine"
+services:
+  windows:
+    image: dockurr/windows
+    container_name: windows
+    environment:
+      VERSION: "10l"
+      USERNAME: "apepine"
+      PASSWORD: "apepine123"
+services:
+  windows:
+    image: dockurr/windows
+    container_name: windows
+    environment:
+      VERSION: "10l"
+      USERNAME: "apepine"
+      PASSWORD: "apepine123"
+services:
+  windows:
+    image: dockurr/windows
+    container_name: windows
+    environment:
+      VERSION: "10l"
+      USERNAME: "apepine"
+      PASSWORD: "apepine123"
+services:
+  windows:
+    image: dockurr/windows
+    container_name: windows
+    environment:
+      VERSION: "10l"
+      USERNAME: "apepine"
+      PASSWORD: "apepine123"
+services:
+  windows:
+    image: dockurr/windows
+    container_name: windows
+    environment:
+      VERSION: "10l"
+      USERNAME: "apepine"
+      PASSWORD: "apepine123"
+services:
+  windows:
+    image: dockurr/windows
+    container_name: windows
+    environment:
+      VERSION: "10l"
+      USERNAME: "apepine"
+      PASSWORD: "apepine123"
+services:
+  windows:
+    image: dockurr/windows
+    container_name: windows
+    environment:
+      VERSION: "10l"
+      USERNAME: "apepine"
+      PASSWORD: "apepine123"
+services:
+  windows:
+    image: dockurr/windows
+    container_name: windows
+    environment:
+      VERSION: "10l"
+      USERNAME: "apepine"
+      PASSWORD: "apepine123"
+services:
+  windows:
+    image: dockurr/windows
+    container_name: windows
+    environment:
+      VERSION: "10l"
+      USERNAME: "apepine"
+      PASSWORD: "apepine123"
+      RAM_SIZE: "4G"
+:services:services:
+  windows:
+    image: dockurr/windows
+    container_name: windows
+    environment:
+      VERSION: "10l"
+      USERNAME: "apepine"
+      PASSWORD: "apepine123"
+      RAM_SIZE: "4G"
+      CPU_CORES: "4"
+      DISK_SIZE: "400G"
+      DISK2_SIZE: "100G"
+      LANGUAGE: "Chinese"
+      REGION: "zh_CN"       
+      KEYBOARD: "cn"       
+
+    devices:
+      - /dev/kvm
+      - /dev/net/tun
+    cap_add:
+      - NET_ADMIN
+    ports:
+      - "8006:8006"
+      - "3389:3389/tcp"
+      - "3389:3389/udp"
+    stop_grace_period: 2m      - "3389:3389/udpstop_grace_period: 2m      - "3389:3389/udp_grace_period: 2m      - "3389:3389/grace_period: 2m      - "3389:3389grace_period: 2m      - "3389:3389grace_period:      - "3389:3389grace_period      - "3389:3389grace      - "3389:3389gracedocker      - "3389:grace      - "3389:      - "3389:3389/tcp"3389:      - "3389:3389/tcp":      - "3389:3389/:      - "3389:3389/3389:      - "3389:3389:      - "3389::      - "8006:8006""3389:      - "8006:8006"3389:      - "8006:3389:      - "80063389:      - "3389      - "      - "      - "      - NET"      -"      -      -      -      - /dev/net/-      - /dev/net-      - /dev/      - /dev/- /dev/      - /dev/dev/      - /devdev/      - //      -/    devices:    devices      REGION: "zh_CN": "cn"      REGION: "zh_CN": "cn      REGION: "zh_CN":      REGION: "zh_CN"      REGION: "zh_CN"      REGION: "_CN"      REGION:CN"      REGIONCN"      LANGUAGE: "Chinese""      LANGUAGE: "Chinese"      LANGUAGE"Chinese      LANGUAGEChinese      DISK2_SIZE: "100G"      DISK2_SIZE:100G"      DISK2_SIZEG"      DISK2_G"      DISK2"      DISK2      DISK      DISK      DISK      DISK      DISKDISK      DISK      CPU_CORES: "4      CPU_CORES: "      CPU_CORES      CPU_      RAM_SIZE: "4G"      RAM_SIZE: "4G      RAM_SIZE: "4      RAM_SIZE: "      RAM_SIZE:      RAM_SIZE      RAM_      RAM      PASSWORD: "apepine123"      PASSWORD: "apepine"      PASSWORD: "apepine      PASSWORD: "      PASSWORD:      PASSWORD      USERNAME: "apepine"      USERNAME: "apepine      USERNAME: "      USERNAME"      USERNAME      VERSION: "10lUSERNAME      VERSION: "10l      VERSION: "10      VERSION: "      VERSION:      VERSION    environment:    environment    container_name: windows
